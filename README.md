@@ -25,4 +25,3 @@
 
 <a href="https://github.com/shauryakothari08-hash">GitHub</a>
 
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shauryakothari08-hash">GitSkins</a></sub>
